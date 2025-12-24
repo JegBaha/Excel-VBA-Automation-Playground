@@ -1,0 +1,19 @@
+# System/IDE
+.DS_Store
+.idea/
+.vscode/
+.vs/
+
+# Python/venv
+.venv/
+__pycache__/
+*.pyc
+
+# Excel/VBA artifacts
+~$*
+*.xlsb
+*.xlk
+*.tmp
+
+# Logs
+*.log

@@ -1,0 +1,6 @@
+[
+  {"Customer":"ACME","Country":"DE","Segment":"Industrial"},
+  {"Customer":"Globex","Country":"US","Segment":"Retail"},
+  {"Customer":"Initech","Country":"NL","Segment":"Industrial"},
+  {"Customer":"Stark","Country":"US","Segment":"Defense"}
+]
